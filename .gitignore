@@ -1,0 +1,4 @@
+weatherProject/.env
+weatherProject/__pycache__/
+weatherProject/venv/
+weatherProject/.vscode/
